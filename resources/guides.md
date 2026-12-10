@@ -30,6 +30,7 @@ Books, technical guides, specifications, and engineering reports grouped by subj
 
 | Resource | Coverage |
 | --- | --- |
+| [Cost per successful resolution: the metric that decides if an AI agent ships — PastAGI](https://pastagi.com/engineering/cost-per-successful-resolution-ai-agent/) | Cost model for agent deployments: failed attempts inflate the numerator, so a cost-per-success ceiling sets the go/no-go threshold against human baseline cost |
 | [Effective harnesses for long-running agents — Anthropic](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | Maintaining progress across context windows |
 | [Harness design for long-running application development — Anthropic](https://www.anthropic.com/engineering/harness-design-long-running-apps) | Generator/evaluator arrangements and harness iteration |
 | [Scaling Managed Agents — Anthropic](https://www.anthropic.com/engineering/managed-agents) | Separating session storage, harness, and sandbox responsibilities |
