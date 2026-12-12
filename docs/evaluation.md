@@ -67,6 +67,7 @@ These benchmarks cover complementary tasks and environments. Pin the version, sp
 | [PerspectiveGap](https://arxiv.org/abs/2606.08878) | Constructing multi-agent orchestration prompts | Pair this targeted capability probe with end-to-end application evaluation |
 | [LoopsBench](https://arxiv.org/abs/2608.00267) | Long-running development with dependencies and regression obligations | Evaluate loop behavior as well as final task resolution |
 | [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) | Discovering website behavior through browser exploration and rebuilding a full-stack application | Complete task artifacts follow the HF access process; pin the cohort, protocol and task version |
+| [EC²-Bench (EC2-Bench)](https://github.com/OpenBMB/EC2-Bench) | Edge-cloud collaboration for long-horizon digital-workspace agents across task performance, cloud cost, and privacy exposure | Pin edge and cloud models, runtime, and collaboration mode (routing, delegation, or advisory); 100 of 128 tasks include privacy annotations |
 
 ## Turn evaluation into a release decision
 

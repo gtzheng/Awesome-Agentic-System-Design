@@ -51,6 +51,7 @@ The catalog groups foundational work and later research by design question.
 | --- | --- | --- |
 | [A-MEM: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) | 2025 | Linked, evolving memory organization |
 | [A Practical Guide for Designing, Developing, and Deploying Production-Grade Agentic AI Workflows](https://arxiv.org/abs/2512.08769) | 2025 | Production workflow design considerations |
+| [Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://arxiv.org/abs/2601.12762) | 2026 | ToolMaster: trial-and-execution paradigm where agents explore tools and self-correct through environment interaction via SFT and GRPO; preprint with [code](https://github.com/NEUIR/ToolMaster) |
 | [RewardHarness: Self-Evolving Agentic Post-Training](https://arxiv.org/abs/2605.08703) | 2026 | Evolving tools and skills for image-edit preference judgments; a specialized reward-modeling study |
 | [Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy](https://arxiv.org/abs/2606.24177) | 2026 | Reusable prompt loops for long research runs; 18 roles in 230.6 KiB of prompts |
 | [Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents — A Source-Code Study of Eleven Systems](https://arxiv.org/abs/2609.00006) | 2026 | Comparing runtime designs in a specific corpus of coding systems |
@@ -70,6 +71,7 @@ The catalog groups foundational work and later research by design question.
 | [PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878) | 2026 | Information selection when instructing other agents |
 | [LoopsBench: From Harness Engineering to Loop Engineering in Coding Agent Evaluation](https://arxiv.org/abs/2608.00267) | 2026 | Dependencies and regression obligations during sustained development |
 | [SWE-Bench Pro Verified: A Reliable Benchmark for Software Engineering Agents](https://arxiv.org/abs/2609.08149) | 2026 | Benchmark quality and verification in a separate SWE-Bench Pro line; do not conflate it with SWE-bench Verified |
+| [Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution](https://arxiv.org/abs/2610.17816) | 2026 | EC²-Bench (EC2-Bench): 128 executable digital-workspace tasks (100 with privacy annotations) jointly measuring task performance, cloud cost, and privacy exposure across routing, delegation, and advisory modes; preprint with [code](https://github.com/OpenBMB/EC2-Bench) and [dataset](https://huggingface.co/datasets/chengpingan/EC2-Bench) |
 | [SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents](https://arxiv.org/abs/2610.21082) | 2026 | Research-direction judgment at decision points, taken from senior researchers' corrections of agents |
 
 See the [benchmark selection guide](../docs/evaluation.md#benchmark-selection) for project links and limitations.
