@@ -60,6 +60,7 @@ AG2 and Microsoft's AutoGen are separate projects. Do not apply one project's re
 | [YYLO](https://github.com/yylo-dev/yylo) | Command-line coding-agent orchestration, isolated task workspaces, validation boundaries, and recorded repository changes |
 | [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | A specialized security-testing application; assess scope controls and evidence handling in authorized environments |
 | [Ponder](https://github.com/Quinnod345/ponder) | Command-line review state machine and append-only JSONL ledger for coding agents, with disk-backed unit inventories, four-role deliberation, coverage gates, and convergence checks |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis that reads agent and MCP server code against the design decisions this list catalogs: tool descriptions a model can act on, typed parameters, retry and timeout handling, guardrails, and tool grants no wider than the agent's stated job, with each finding offered as a targeted edit; useful for seeing which loop, state, and permission choices a codebase actually made rather than which it documents |
 
 ## Project status and migration
 
