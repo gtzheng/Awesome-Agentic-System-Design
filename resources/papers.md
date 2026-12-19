@@ -42,6 +42,7 @@ The catalog groups foundational work and later research by design question.
 | [Capable language models can outgrow the benefits of collaboration](https://www.nature.com/articles/s42256-026-01268-y) | 2025 (preprint); 2026 (Nature Machine Intelligence) | Evaluating when collaboration helps or hurts across model capabilities and task settings |
 | [OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918) | 2025 | Formulator, planner, coder, and critic roles; UCB selects which candidate plan to pursue |
 | [CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery](https://arxiv.org/abs/2604.01658) | 2026 | Evolving multi-agent systems for discovery tasks |
+| [NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757) | 2026 | Role-free agent nodes in a layered topology, trained jointly from one shared terminal reward |
 | [AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) | 2026 | A fresh-context reviewer that re-runs candidate results and can veto them, with parallel budget allocation |
 | [AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876) | 2026 | A proposer and a reviewer search over research states with MCTS; each state keeps the probes, failed attempts, and review |
 
