@@ -14,6 +14,7 @@ Books, technical guides, specifications, and engineering reports grouped by subj
 | [Agentic Design Patterns — Antonio Gulli, Springer](https://link.springer.com/book/10.1007/978-3-032-01402-3) | A book-length pattern reference; full text may require purchase or institutional access |
 | [Designing Agentic AI Systems, Part 1: Agent Architectures — Vectorize](https://vectorize.io/blog/designing-agentic-ai-systems-part-1-agent-architectures) | A practical introduction to architectural choices |
 | [7 Practical Design Patterns for Agentic Systems — MongoDB](https://www.mongodb.com/resources/basics/artificial-intelligence/agentic-systems) | Patterns illustrated from a data-platform perspective |
+| [Coding Team Blueprint: Coordinator, Builders, Separate Reviewer & Tester — AgentCV](https://agentcv.ai/blueprints/software-delivery-builder-reviewer-team) | Design guide synthesized from 8 public multi-agent coding setups covering role separation, isolated branches, and independent reviewer/tester completion criteria |
 
 ## Context, tools, and collaboration
 
