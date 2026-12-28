@@ -60,6 +60,7 @@ AG2 and Microsoft's AutoGen are separate projects. Do not apply one project's re
 | [YYLO](https://github.com/yylo-dev/yylo) | Command-line coding-agent orchestration, isolated task workspaces, validation boundaries, and recorded repository changes |
 | [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | A specialized security-testing application; assess scope controls and evidence handling in authorized environments |
 | [Ponder](https://github.com/Quinnod345/ponder) | Command-line review state machine and append-only JSONL ledger for coding agents, with disk-backed unit inventories, four-role deliberation, coverage gates, and convergence checks |
+| [PaceHelm](https://github.com/vincent-lxc/pacehelm) | Host-external Apache-2.0 TypeScript control plane (`v0.4.0`, early-stage) for stateful multi-turn agents: preserves Prompt KV-Caches by fixing main-thread model/prefix while scaling effort, enforces read-only planning before workspace edits, isolates multi-step execution with deterministic verification, and ships offline synthetic quota replay and a local AG-UI compare CLI (host enforces tool/filesystem sandboxing; no live savings claimed) |
 
 ## Project status and migration
 
