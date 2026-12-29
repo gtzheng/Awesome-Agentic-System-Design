@@ -23,6 +23,7 @@ Books, technical guides, specifications, and engineering reports grouped by subj
 | [Writing effective tools for AI agents — Anthropic](https://www.anthropic.com/engineering/writing-tools-for-agents) | Tool interfaces and evaluations |
 | [How we built our multi-agent research system — Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system) | A concrete research-agent architecture and its tradeoffs |
 | [Agent Skills specification](https://agentskills.io/specification) | Packaging reusable task instructions and supporting resources |
+| [Claude Code Skills Team Guide — Alook](https://alook.ai/blog/claude-code-skills-team-guide) | Practical guide for authoring, versioning, and sharing `SKILL.md` instructions across engineering teams |
 | [MCP specification, 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | The versioned tool/resource protocol reference |
 | [A2A specification](https://a2a-protocol.org/latest/specification/) | Agent-service interoperability and migration details |
 
