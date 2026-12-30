@@ -22,6 +22,7 @@ Books, technical guides, specifications, and engineering reports grouped by subj
 | [Effective context engineering for AI agents — Anthropic](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Selecting and maintaining useful context |
 | [Writing effective tools for AI agents — Anthropic](https://www.anthropic.com/engineering/writing-tools-for-agents) | Tool interfaces and evaluations |
 | [How we built our multi-agent research system — Anthropic](https://www.anthropic.com/engineering/multi-agent-research-system) | A concrete research-agent architecture and its tradeoffs |
+| [Context isolation in coding agent loops — Depot](https://depot.dev/blog/context-isolation-in-coding-agent-loops) | Splitting planning, building, and review into separate subagents that pass structured handoffs, with a human gate before code is written |
 | [Agent Skills specification](https://agentskills.io/specification) | Packaging reusable task instructions and supporting resources |
 | [MCP specification, 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) | The versioned tool/resource protocol reference |
 | [A2A specification](https://a2a-protocol.org/latest/specification/) | Agent-service interoperability and migration details |
