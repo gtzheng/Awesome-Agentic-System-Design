@@ -65,6 +65,7 @@ The catalog groups foundational work and later research by design question.
 | [Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/abs/2611.02633) | 2026 | Evaluating teamwork on tasks a model can solve alone, distinguishing collaboration from individual capability |
 | [GAIA: a benchmark for General AI Assistants](https://arxiv.org/abs/2311.12983) | 2023 | General assistant evaluation involving reasoning and tools |
 | [Survey on Evaluation of LLM-based Agents](https://arxiv.org/abs/2503.16416) | 2025 | Evaluation dimensions and methodology |
+| [How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/abs/2612.43913) | 2026 | Chen and Mu; empirical audit of the long-horizon label and reporting of required task length, observed effort, and execution limits; preprint |
 | [MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents](https://arxiv.org/abs/2503.01935) | 2025 | Measuring behavior across interacting agents |
 | [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://arxiv.org/abs/2604.08523) | 2026 | Live web workflows with an interception layer for final submissions |
 | [PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878) | 2026 | Information selection when instructing other agents |
